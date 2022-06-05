@@ -1,4 +1,5 @@
-<img width="1559" alt="Captura de Pantalla 2022-06-05 a la(s) 12 30 43" src="https://user-images.githubusercontent.com/39806327/172062838-006ed18b-19c1-415a-a9b0-d7384fc11700.png">
+
+<img width="1563" alt="Captura de Pantalla 2022-06-05 a la(s) 12 38 47" src="https://user-images.githubusercontent.com/39806327/172063146-a0c9ba07-251a-489e-9bc4-cd67f42cfeca.png">
 <img width="957" alt="Captura de Pantalla 2022-06-05 a la(s) 12 31 11" src="https://user-images.githubusercontent.com/39806327/172062852-9af17267-5c1d-4086-aabe-166564fe734a.png">
 <img width="961" alt="Captura de Pantalla 2022-06-05 a la(s) 12 31 27" src="https://user-images.githubusercontent.com/39806327/172062864-19d5b86f-476a-49fc-b368-a56115aaa2b6.png">
 <img width="964" alt="Captura de Pantalla 2022-06-05 a la(s) 12 31 41" src="https://user-images.githubusercontent.com/39806327/172062872-99d87edb-a493-4ccf-be93-95f9fe549198.png">
