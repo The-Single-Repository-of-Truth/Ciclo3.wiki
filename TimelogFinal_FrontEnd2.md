@@ -1,20 +1,27 @@
+<img width="927" alt="Captura de Pantalla 2022-06-06 a la(s) 17 05 58" src="https://user-images.githubusercontent.com/39806327/172257098-673afdbd-4d9a-40a6-b21e-a704e21aa8b8.png">
+<img width="928" alt="Captura de Pantalla 2022-06-06 a la(s) 17 06 22" src="https://user-images.githubusercontent.com/39806327/172257144-0b4e4116-4130-46e2-8941-202571094758.png">
+<img width="928" alt="Captura de Pantalla 2022-06-06 a la(s) 17 06 42" src="https://user-images.githubusercontent.com/39806327/172257194-58a3759e-c96f-4a7e-a9d7-f927a406b692.png">
+<img width="928" alt="Captura de Pantalla 2022-06-06 a la(s) 17 07 05" src="https://user-images.githubusercontent.com/39806327/172257229-aa07c9f8-8293-46be-81be-fe84d623efe3.png">
+<img width="929" alt="Captura de Pantalla 2022-06-06 a la(s) 17 07 27" src="https://user-images.githubusercontent.com/39806327/172257274-42665970-57b4-46fb-8097-40c4bb67690a.png">
+<img width="927" alt="Captura de Pantalla 2022-06-06 a la(s) 17 07 49" src="https://user-images.githubusercontent.com/39806327/172257309-0b8345b0-135d-4a53-9cd3-2b4bba95c91a.png">
+<img width="929" alt="Captura de Pantalla 2022-06-06 a la(s) 17 08 10" src="https://user-images.githubusercontent.com/39806327/172257333-342d138f-ca38-41ba-873f-efa71170c67a.png">
+<img width="929" alt="Captura de Pantalla 2022-06-06 a la(s) 17 08 30" src="https://user-images.githubusercontent.com/39806327/172257377-7c8f
+<img width="926" alt="Captura de Pantalla 2022-06-06 a la(s) 17 08 48" src="https://user-images.githubusercontent.com/39806327/172257413-06996d50-4597-4dba-9e55-fd8e2806b851.png">
+<img width="927" alt="Captura de Pantalla 2022-06-06 a la(s) 17 09 25" src="https://user-images.githubusercontent.com/39806327/172257492-44af3f79-1403-4ef8-9612-f3ef055eb9b2.png">
+<img width="930" alt="Captura de Pantalla 2022-06-06 a la(s) 17 09 46" src="https://user-images.githubusercontent.com/39806327/172257523-4b492aa6-f609-4ffc-be8d-cc1eee3653f5.png">
+<img width="928" alt="Captura de Pantalla 2022-06-06 a la(s) 17 10 12" src="https://user-images.githubusercontent.com/39806327/172257569-8c3bb248-6a5e-47e3-97db-4f6cba1c4986.png">
+<img width="930" alt="Captura de Pantalla 2022-06-06 a la(s) 17 10 27" src="https://user-images.githubusercontent.com/39806327/172257595-e794ec2b-670b-4124-bd77-91d3000da1ed.png">
+<img width="931" alt="Captura de Pantalla 2022-06-06 a la(s) 17 10 47" src="https://user-images.githubusercontent.com/39806327/172257655-b9f05b25-4e3e-45c2-ae3f-8c12a5d91931.png">
 
-<img width="1040" alt="Captura de Pantalla 2022-06-05 a la(s) 11 20 39" src="https://user-images.githubusercontent.com/39806327/172060237-233bee09-8057-42ca-8b12-4d167b3b88ce.png">
-<img width="1040" alt="Captura de Pantalla 2022-06-05 a la(s) 11 21 03" src="https://user-images.githubusercontent.com/39806327/172060254-588266f6-6ba2-4e3f-b746-780a53961afd.png">
-<img width="1042" alt="Captura de Pantalla 2022-06-05 a la(s) 11 21 24" src="https://user-images.githubusercontent.com/39806327/172060273-3d186dda-b3b6-432d-9c56-edb6fb4f29e6.png">
-<img width="1045" alt="Captura de Pantalla 2022-06-05 a la(s) 11 21 44" src="https://user-images.githubusercontent.com/39806327/172060286-3ad3ed49-04ad-4fda-bf3b-1479ebae2928.png">
-<img width="1037" alt="Captura de Pantalla 2022-06-05 a la(s) 11 22 07" src="https://user-images.githubusercontent.com/39806327/172060298-d86121a1-f5f0-4f2d-b775-2de3a34f81f0.png">
-<img width="1040" alt="Captura de Pantalla 2022-06-05 a la(s) 11 22 28" src="https://user-images.githubusercontent.com/39806327/172060313-1d8bb2b2-67e1-4565-8450-a9c7eeafb4bf.png">
-<img width="1033" alt="Captura de Pantalla 2022-06-05 a la(s) 11 22 49" src="https://user-images.githubusercontent.com/39806327/172060326-0879f48e-a55e-4321-88df-6af015e2b95a.png">
-<img width="1035" alt="Captura de Pantalla 2022-06-05 a la(s) 11 23 09" src="https://user-images.githubusercontent.com/39806327/172060337-078ee
-<img width="1038" alt="Captura de Pantalla 2022-06-05 a la(s) 11 23 26" src="https://user-images.githubusercontent.com/39806327/172060350-230dddef-f3b3-4d95-9096-c12ab0a84a34.png">
-66c-44ba-44fd-ba5a-f56a1e47c750.png">
-<img width="1036" alt="Captura de Pantalla 2022-06-05 a la(s) 11 23 53" src="https://user-images.githubusercontent.com/39806327/172060369-29295193-8ddb-4462-9d18-7bd8d04bd966.png">
-<img width="1035" alt="Captura de Pantalla 2022-06-05 a la(s) 11 24 31" src="https://user-images.githubusercontent.com/39806327/172060399-a7ce5ec6-e6f0-48ab-8fe8-3920e35e6976.png">
-<img width="1035" alt="Captura de Pantalla 2022-06-05 a la(s) 11 24 50" src="https://user-images.githubusercontent.com/39806327/172060417-b1abec34-f14d-4028-be4d-658739246084.png">
-<img width="1035" alt="Captura de Pantalla 2022-06-05 a la(s) 11 25 11" src="https://user-images.githubusercontent.com/39806327/172060435-ee95c576-8cde-4fd9-a71a-92f07298401e.png">
-<img width="1037" alt="Captura de Pantalla 2022-06-05 a la(s) 11 25 29" src="https://user-images.githubusercontent.com/39806327/172060445-898adcc9-5aa0-4ed1-ab78-4033e44ddefd.png">
-<img width="1038" alt="Captura de Pantalla 2022-06-05 a la(s) 11 25 49" src="https://user-images.githubusercontent.com/39806327/172060456-8b133359-c717-438c-9c64-f7c48cbaa1d9.png">
-<img width="1048" alt="Captura de Pantalla 2022-06-05 a la(s) 11 26 06" src="https://user-images.githubusercontent.com/39806327/172060477-78002fd0-f13b-49b7-90e2-62af071b0279.png">
+
+
+
+
+
+
+
+
+
+
 
 
