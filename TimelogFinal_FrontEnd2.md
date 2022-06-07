@@ -1,5 +1,3 @@
-Link del excel: https://docs.google.com/spreadsheets/d/15SUPWQLW3JCLPOoSWJn2zBGXNkaTg_8sVQr1LfJOChI/edit?usp=sharing
-
 <img width="927" alt="Captura de Pantalla 2022-06-06 a la(s) 17 05 58" src="https://user-images.githubusercontent.com/39806327/172257098-673afdbd-4d9a-40a6-b21e-a704e21aa8b8.png">
 <img width="928" alt="Captura de Pantalla 2022-06-06 a la(s) 17 06 22" src="https://user-images.githubusercontent.com/39806327/172257144-0b4e4116-4130-46e2-8941-202571094758.png">
 <img width="928" alt="Captura de Pantalla 2022-06-06 a la(s) 17 06 42" src="https://user-images.githubusercontent.com/39806327/172257194-58a3759e-c96f-4a7e-a9d7-f927a406b692.png">
